@@ -1,0 +1,12 @@
+// The networks whose idents play on the wall, in the order they sit in img/channels.webp: one row a language, eight to a row.
+// Draft selection: the client still has to confirm which of these the service carries and may show.
+// glow is the light the screen throws; null takes the wall's own colour.
+export const CHANNELS = {
+  he: [{ name: "קשת 12", glow: '#e1956a' }, { name: "רשת 13", glow: '#364290' }, { name: "עכשיו 14", glow: '#e15963' }, { name: "ספורט 5", glow: null }, { name: "כאן 11", glow: null }, { name: "ספורט 1", glow: '#05e186' }, { name: "ONE", glow: '#aab4e1' }, { name: "5 פלוס", glow: null }],
+  en: [{ name: "CNN", glow: '#e11c1f' }, { name: "HBO", glow: null }, { name: "ESPN", glow: '#e17c77' }, { name: "Sky Sports", glow: '#e16e79' }, { name: "FOX", glow: '#e16551' }, { name: "Discovery", glow: null }, { name: "Disney Channel", glow: '#b2d2e1' }, { name: "BBC One", glow: '#e15457' }],
+  ru: [{ name: "СТС", glow: '#e1b74d' }, { name: "ТНТ", glow: '#d0e1da' }, { name: "Матч!", glow: '#e1af59' }, { name: "ערוץ 9", glow: '#83aae1' }, { name: "Пятница!", glow: '#e17e8c' }, { name: "Карусель", glow: '#afd1e1' }, { name: "МУЗ", glow: '#e12da3' }, { name: "Домашний", glow: '#e17498' }],
+  fa: [{ name: "Iran International", glow: '#cec8e1' }, { name: "Manoto", glow: '#e1576f' }, { name: "GEM TV", glow: '#e11518' }, { name: "MBC Persia", glow: '#e10b14' }, { name: "BBC Persian", glow: '#e1060c' }, { name: "PMC", glow: '#1998e1' }, { name: "AVA Family", glow: '#e1835f' }, { name: "Persiana HD", glow: null }],
+  fr: [{ name: "TF1", glow: '#d4a6e1' }, { name: "Canal+", glow: '#e1e1e1' }, { name: "M6", glow: '#e13239' }, { name: "RMC Sport", glow: '#e1919f' }, { name: "France 2", glow: null }, { name: "France 24", glow: '#0aaae1' }, { name: "L'Équipe", glow: '#d72e4a' }, { name: "BFM TV", glow: null }],
+  es: [{ name: "Antena 3", glow: '#e16b36' }, { name: "Univision", glow: '#6e69a9' }, { name: "DAZN LaLiga", glow: '#494e67' }, { name: "Telecinco", glow: '#c9cfe1' }, { name: "Telemundo", glow: '#e11a26' }, { name: "laSexta", glow: '#3ee196' }, { name: "Cuatro", glow: '#e1666c' }, { name: "La 1", glow: '#b9c6e1' }],
+  ar: [{ name: "MBC 1", glow: '#e1a1a8' }, { name: "beIN Sports", glow: '#9d6ed9' }, { name: "Dubai TV", glow: '#1f5360' }, { name: "Al Arabiya", glow: null }, { name: "MBC 2", glow: '#4f8ad3' }, { name: "MBC Action", glow: '#cfbe4e' }, { name: "Abu Dhabi TV", glow: null }, { name: "MBC Drama", glow: '#3a3a5c' }],
+};

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>D-TV טלוויזיה מכל העולם</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="אתר בעברית לשירות הטלוויזיה D-TV, שידורים מכל העולם דרך האינטרנט. נפתח בקיר מסכים שמתחלף לפי השפה שבוחרים, וממשיך למה שרואים, למכשירים, למסלולים ולמחירים, לסטרימרים, לתרומה לניצולי השואה, לשאלות ולהצטרפות בוואטסאפ.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ערוצים בשידור חי, סרטים וסדרות ביותר מ-120 שפות, ישר לטלוויזיה, לטלפון ולמחשב. בלי צלחת לוויין. מ-49.90 ₪ לחודש.">
+<meta name="theme-color" content="#060914">
+<link rel="icon" href="img/favicon.png">
+<link rel="preload" href="fonts/leon-wide.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/leon-product.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/page.css">
+</head>
+<body>
+<!-- icons: Lucide, ISC licence -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></symbol><symbol id="i-mobile" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2" ry="2" /> <path d="M12 18h.01" /></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></symbol></svg>
+<a class="skip" href="#languages">דילוג לבחירת שפה</a>
+<header>
+  <a class="home" href="#hero"><img src="img/logo.webp" width="520" height="181" alt="D-TV טלוויזיה מכל העולם, חזרה לראש העמוד"></a>
+  <nav aria-label="ניווט בעמוד">
+    <a href="#watch">מה רואים</a>
+    <a href="#plans">מסלולים ומחירים</a>
+    <a href="#devices">מכשירים</a>
+    <a href="#streamer">סטרימרים</a>
+    <a href="#questions">שאלות</a>
+  </nav>
+  <a class="cta small" href="https://wa.me/972542292323">וואטסאפ</a>
+</header>
+<main>
+  <section id="hero" aria-labelledby="title">
+    <div id="stage">
+      <canvas id="wall" role="img" aria-label="קיר של מסכי טלוויזיה, כל אחד משדר בשפה אחרת"></canvas>
+      <div id="copy">
+        <div class="row">
+          <h1 id="title">העולם משדר<br>בשפה שלכם</h1>
+          <div>
+            <p class="lead">ערוצים בשידור חי, סרטים וסדרות ביותר מ-120 שפות, ישר לטלוויזיה, לטלפון ולמחשב. בלי צלחת לוויין ובלי טכנאי.</p>
+            <div class="go">
+              <a class="cta" href="#plans">הצטרפו עכשיו</a>
+              <p><b>מ-49.90 ₪ לחודש</b><br><span>במנוי ל-12 חודשים</span></p>
+            </div>
+          </div>
+        </div>
+        <div class="pick">
+          <h2 id="pick-title">באיזו שפה תרצו לצפות?</h2>
+          <ul id="languages" aria-labelledby="pick-title"></ul>
+        </div>
+        <p class="sr" id="now" aria-live="polite"></p>
+      </div>
+      <div id="gate">
+        <h2>
+          <span class="figure"><b>120+</b> שפות</span>
+          <span class="figure"><b>80</b> מדינות</span>
+        </h2>
+        <div class="end">
+          <p>בכל מסלול בוחרים שפה ומקבלים את כל מה שיש בה: ערוצים בשידור חי וספריית סרטים וסדרות.</p>
+          <a class="cta dark" href="https://wa.me/972542292323">שאלו אותנו על השפה שלכם</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="watch" aria-labelledby="watch-title">
+    <div class="set" aria-hidden="true">
+      <div class="device" id="device" data-kind="tv"><canvas id="screen"></canvas></div>
+    </div>
+    <div class="guide">
+      <h2 id="watch-title">מזפזפים בין ערוצים, נשארים בשפה שלכם</h2>
+      <p>בכל שפה יש בין עשרות למאות ערוצים בשידור חי, ולצידם ספריית סרטים וסדרות לצפייה מתי שנוח לכם.</p>
+      <ul class="zap">
+        <li data-show="0">חדשות</li>
+        <li data-show="1">ספורט</li>
+        <li data-show="2">סרטים</li>
+        <li data-show="3">סדרות</li>
+        <li data-show="4">ילדים</li>
+        <li data-show="5">מוזיקה</li>
+        <li data-show="6">טבע</li>
+        <li data-show="7">בישול</li>
+      </ul>
+      <h2>מתחילים בסלון, ממשיכים בדרך</h2>
+      <p>מתקינים את האפליקציה על כמה מכשירים שרוצים, ועוברים ביניהם בלי להפסיק לצפות.</p>
+      <ul class="zap">
+        <li data-device="tv">טלוויזיה</li>
+        <li data-device="laptop">מחשב</li>
+        <li data-device="tablet">טאבלט</li>
+        <li data-device="phone">טלפון</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="plans" aria-labelledby="plans-title">
+    <h2 id="plans-title">הכול פתוח בכל מסלול. בוחרים רק לכמה זמן.</h2>
+    <div class="plans">
+      <article class="plan year">
+        <h3>אולטימייט <small>12 חודשים</small></h3>
+        <div class="months" data-n="12" aria-hidden="true"></div>
+        <p class="price"><b>49.90 ₪</b> לחודש</p>
+        <p>599 ₪ בסך הכול, ואפשר לחלק לתשלומים באשראי. זה 29% פחות לחודש מאשר בפאוור.</p>
+        <a class="cta" href="https://pay.sumit.co.il/5cjhy8/5hk7j6/5hk9uj/">לרכישת אולטימייט</a>
+      </article>
+      <article class="plan extreme">
+        <h3>אקסטרים <small>6 חודשים</small></h3>
+        <div class="months" data-n="6" aria-hidden="true"></div>
+        <p class="price"><b>59.90 ₪</b> לחודש</p>
+        <p>359 ₪ בסך הכול.</p>
+        <a class="cta dark" href="https://pay.sumit.co.il/5cjhy8/5hk7j6/5hkhyv/">לרכישת אקסטרים</a>
+      </article>
+      <article class="plan power">
+        <h3>פאוור <small>3 חודשים</small></h3>
+        <div class="months" data-n="3" aria-hidden="true"></div>
+        <p class="price"><b>69.90 ₪</b> לחודש</p>
+        <p>209 ₪ בסך הכול.</p>
+        <a class="cta dark" href="https://pay.sumit.co.il/5cjhy8/5hk7j6/5hki7d/">לרכישת פאוור</a>
+      </article>
+    </div>
+    <div class="always">
+      <h3>מה כלול בכל מסלול</h3>
+      <ul>
+        <li>כל הערוצים החיים וספריית הסרטים והסדרות בשפה שבחרתם</li>
+        <li>שידורים באיכות HD ו-4K</li>
+        <li>התקנה על כמה מכשירים שתרצו</li>
+        <li>תמיכה ועדכוני ערוצים בלי תוספת תשלום</li>
+      </ul>
+    </div>
+    <div class="after">
+      <h3>ומה קורה אחרי התשלום</h3>
+      <ol>
+        <li><b>עכשיו</b> בוחרים מסלול ומשלמים בכרטיס אשראי.</li>
+        <li><b>תוך 24 שעות</b> מגיעים אליכם למייל שם משתמש, סיסמה, כתובת שרת פרטית ומדריך התקנה.</li>
+        <li><b>ומשם</b> מורידים את האפליקציה, נכנסים עם הפרטים שקיבלתם וצופים.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="devices" aria-labelledby="devices-title">
+    <h2 id="devices-title">על איזו טלוויזיה זה עובד?</h2>
+    <ul class="brands sets">
+      <li><img src="img/brands/samsung.webp" width="540" height="180" loading="lazy" alt="Samsung"><span>דגמים מ-2018, או Tizen מגרסה&nbsp;4</span></li>
+      <li><img src="img/brands/lg.webp" width="540" height="180" loading="lazy" alt="LG"><span>דגמים מ-2018, או webOS מגרסה&nbsp;4</span></li>
+      <li><img src="img/brands/xiaomi.webp" width="540" height="180" loading="lazy" alt="Xiaomi"><span>Android TV מגרסה&nbsp;8</span></li>
+      <li><img src="img/brands/sony.webp" width="540" height="180" loading="lazy" alt="Sony"><span>Android TV מגרסה&nbsp;8</span></li>
+      <li><img src="img/brands/philips.webp" width="540" height="180" loading="lazy" alt="Philips"><span>Android TV מגרסה&nbsp;8</span></li>
+      <li><img src="img/brands/tcl.webp" width="540" height="180" loading="lazy" alt="TCL"><span>Android TV מגרסה&nbsp;8</span></li>
+    </ul>
+    <p>וגם על כל טלוויזיה אחרת עם Android TV מגרסה&nbsp;8.</p>
+    <div class="kinds">
+      <div>
+        <h3>סטרימרים</h3>
+        <ul class="brands">
+          <li><img src="img/brands/google-tv.webp" width="540" height="180" loading="lazy" alt="Google TV"><span>Chromecast ו-onn. 4K</span></li>
+          <li><img src="img/brands/apple-tv.webp" width="540" height="180" loading="lazy" alt="Apple TV"><span>מגרסה&nbsp;14</span></li>
+          <li><img src="img/brands/fire-tv.webp" width="540" height="180" loading="lazy" alt="Amazon Fire TV"><span>מדור&nbsp;3</span></li>
+          <li><img src="img/brands/android-tv.webp" width="540" height="180" loading="lazy" alt="Android TV"><span>Xiaomi, NVIDIA, Mecool, GOtv</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>מחשבים</h3>
+        <ul class="brands">
+          <li><img src="img/brands/windows.webp" width="540" height="180" loading="lazy" alt="Windows"><span>מגרסה&nbsp;8</span></li>
+          <li><img src="img/brands/macos.webp" width="540" height="180" loading="lazy" alt="macOS"><span>מחשבי Mac</span></li>
+          <li><img src="img/brands/vlc.webp" width="540" height="180" loading="lazy" alt="VLC"><span>מגרסה&nbsp;2</span></li>
+        </ul>
+        <p>או ישר בדפדפן: Chrome, Edge ו-Opera.</p>
+      </div>
+      <div>
+        <h3>טלפונים וטאבלטים</h3>
+        <ul class="brands">
+          <li><img src="img/brands/android.webp" width="540" height="180" loading="lazy" alt="Android"><span>Android מגרסה&nbsp;8</span></li>
+          <li><img src="img/brands/ios.webp" width="540" height="180" loading="lazy" alt="iOS"><span>iPhone ו-iPad, מגרסה&nbsp;14</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="streamer" aria-labelledby="streamer-title">
+    <img src="img/streamer.webp" width="1400" height="1000" loading="lazy" alt="הדמיה של סטרימר לבן קטן עם כבל קצר, ולידו שלט">
+    <div>
+      <h2 id="streamer-title">הטלוויזיה לא חכמה? הסטרימר כן.</h2>
+      <p>מכשיר קטן של Google TV שמחברים לטלוויזיה ולאינטרנט. הוא מגיע מוכן לצפייה, עם D-TV ועם אפליקציות כמו YouTube, Spotify, כאן&nbsp;11, קשת&nbsp;12 ורשת&nbsp;13.</p>
+      <ul class="shop">
+        <li><span>סטרימר 4K</span> <b>399 ₪</b> <a class="cta dark small" href="https://pay.sumit.co.il/5cjhy8/5tzo7j/" aria-label="לרכישת סטרימר 4K">לרכישה</a></li>
+        <li><span>סטרימר HD</span> <b>349 ₪</b> <a class="cta dark small" href="https://pay.sumit.co.il/5cjhy8/5u0p8i/" aria-label="לרכישת סטרימר HD">לרכישה</a></li>
+        <li><span>סטרימר ומנוי ביחד</span> <em>המחיר לפי הבחירה</em> <a class="cta dark small" href="https://pay.sumit.co.il/5cjhy8/5zgzpf/" aria-label="לבחירת סטרימר ומנוי ביחד">לבחירה</a></li>
+      </ul>
+      <p class="more">יש גם חבילה לעסקים, מ-59.90 ₪ לחודש, וחבילה לדיור מוגן ולבתי אבות. <a href="https://wa.me/972542292323?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%97%D7%91%D7%99%D7%9C%D7%94%20%D7%9C%D7%A2%D7%A1%D7%A7%D7%99%D7%9D%20%D7%90%D7%95%20%D7%9C%D7%93%D7%99%D7%95%D7%A8%20%D7%9E%D7%95%D7%92%D7%9F">דברו איתנו בוואטסאפ</a></p>
+    </div>
+  </section>
+
+  <section id="community" aria-labelledby="community-title">
+    <h2 id="community-title">טלוויזיה בשפה שלהם, במתנה לניצולי השואה</h2>
+    <div>
+      <p>יחד עם עמותות מוכרות אנחנו תורמים לניצולים פתרון טלוויזיה שפיתחנו במיוחד לגיל הזהב. כל ניצול מקבל ממנו בלי תשלום מערכת מדיה קלה לשימוש, נגן ידידותי שמותאם למבוגרים וחבילת ערוצים בשפה שלו.</p>
+      <p>אפשר להצטרף ולתרום.</p>
+      <p class="ways"><a class="cta" href="mailto:2give@d-tv.co.il"><svg aria-hidden="true"><use href="#i-mail"/></svg>כתבו לנו</a> <a href="tel:+97235200054"><svg aria-hidden="true"><use href="#i-phone"/></svg>או התקשרו, <bdi dir="ltr">03-5200054</bdi></a></p>
+    </div>
+  </section>
+
+  <section id="questions" aria-labelledby="questions-title">
+    <h2 id="questions-title">שאלות שחוזרות</h2>
+    <div>
+      <details open><summary>מה זה בעצם D-TV?</summary><p>שירות טלוויזיה דרך האינטרנט. בוחרים שפה ומקבלים בחבילה אחת את הערוצים, התוכניות והסרטים שיש בה, גם בשידור חי וגם לצפייה לפי בחירה.</p></details>
+      <details><summary>צריך צלחת לוויין או טכנאי?</summary><p>לא. השירות עובד דרך האינטרנט, ולכן גם לא מושפע ממזג האוויר. מתקינים לבד לפי המדריך שנשלח במייל.</p></details>
+      <details><summary>אילו שפות יש?</summary><p>יותר מ-120 שפות מ-80 מדינות, ביניהן אנגלית, ספרדית, ערבית, צרפתית, יפנית, פורטוגזית, רוסית, סינית, הינדי, טורקית, גרמנית, איטלקית, פרסית וארמנית. אם השפה שלכם לא ברשימה, שאלו אותנו אם היא זמינה.</p></details>
+      <details><summary>על אילו מכשירים זה עובד?</summary><p>טלוויזיות חכמות, סטרימרים, ממירים, מחשבים, טלפונים וטאבלטים שתומכים באפליקציה. <a href="#devices">הרשימה המלאה כאן</a>, ולטלוויזיה שלא מופיעה בה אפשר לחבר <a href="#streamer">סטרימר</a>.</p></details>
+      <details><summary>יש תוכן לילדים?</summary><p>כן. יש ערוצים חיים ותוכן לפי בחירה שמתאימים לילדים, והמבחר משתנה ממדינה למדינה.</p></details>
+      <details><summary>אפשר לקבל ערוצי דת?</summary><p>כן. יש שידורי יהדות, נצרות, אסלאם, הינדואיזם ובודהיזם. מבקשים את החבילה המתאימה בזמן ההצטרפות.</p></details>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <h2 id="join-title">אז איך אומרים אצלכם שלום?</h2>
+    <p>בחרו שפה ונמשיך משם בוואטסאפ.</p>
+    <ul id="hellos"></ul>
+  </section>
+</main>
+<footer>
+  <address class="contact">
+    <p><a href="tel:+97235200054" aria-label="טלפון 03-5200054"><svg aria-hidden="true"><use href="#i-phone"/></svg><bdi dir="ltr">03-5200054</bdi></a><a href="tel:+972542292323" aria-label="נייד 054-2292323"><svg aria-hidden="true"><use href="#i-mobile"/></svg><bdi dir="ltr">054-2292323</bdi></a></p>
+    <p><a href="mailto:sales@d-tv.co.il"><svg aria-hidden="true"><use href="#i-mail"/></svg>sales@d-tv.co.il</a><a href="mailto:service@d-tv.co.il"><svg aria-hidden="true"><use href="#i-mail"/></svg>service@d-tv.co.il</a></p>
+    <p><span><svg aria-hidden="true"><use href="#i-pin"/></svg>שדרות שאול המלך 39, תל אביב</span></p>
+  </address>
+  <ul>
+    <li><a href="https://t.me/iptv_worldwide">טלגרם</a></li>
+    <li><a href="https://www.instagram.com/d.tv.service/">אינסטגרם</a></li>
+    <li><a href="https://www.facebook.com/DTV.customerservice">פייסבוק</a></li>
+    <li><a href="https://www.linkedin.com/company/d-tv/">לינקדאין</a></li>
+    <li><a href="https://www.d-tv.co.il/he/career">דרושים</a></li>
+    <li><a href="https://www.d-tv.co.il/he/terms-and-conditions">תקנון ותנאי שירות</a></li>
+    <li><a href="https://www.d-tv.co.il/he/privacy-policy">מדיניות פרטיות</a></li>
+    <li><a href="https://www.d-tv.co.il/he/accessibility">הצהרת נגישות</a></li>
+  </ul>
+</footer>
+<script type="module" src="js/main.js"></script>
+<script type="module" src="js/page.js"></script>
+</body>
+</html>
